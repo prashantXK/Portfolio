@@ -13,7 +13,6 @@ portfolio-react/
 │   └── components/       # Header, Hero, Stack (3D orbit), Projects (scroll-driven cards), Contact, Snow…
 ├── api/contact.js        # ★ serverless email endpoint (Vercel function)
 ├── public/images/        # project card images (moresi, aquella, realestategin, stsdew, atc, jerusalem, vexora)
-├── .env.example          # email credentials template
 └── dist/                 # pre-built static output (npm run build regenerates it)
 ```
 
@@ -28,7 +27,7 @@ npm run build    # production build → dist/
 `npm run dev` now runs **the real backend** — `vite.config.js` executes the exact same `api/contact.js` function that Vercel deploys, inside the dev server. One credential is needed:
 
 1. Get `RESEND_API_KEY` (Vercel → Integrations → Resend after you deploy there, or free at [resend.com](https://resend.com) using your `prashantxkumar04@gmail.com` Gmail).
-2. Copy `.env.local.example` → `.env.local` and paste the key: `RESEND_API_KEY=re_xxxxxxxx`
+2. Create a file named `.env.local` in the project root — it stays on your machine only (git-ignored, never pushed to GitHub) — and paste the key: `RESEND_API_KEY=re_xxxxxxxx`
 3. `npm run dev` → open the contact form → submit. Mail goes **from your own backend to your Gmail** — no third-party form service, same secure path as production. Health check: open `http://localhost:5173/api/contact` → `{"configured":true,...}`.
 
 `.env.local` is git-ignored — real keys never get committed. (Alternative: `vercel dev` also works and pulls env vars from your linked Vercel project.)
