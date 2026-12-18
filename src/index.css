@@ -103,7 +103,9 @@ html[data-theme="dark"] .blob-2{background:#1e3a8a;opacity:.4}
 @keyframes drift{to{transform:translate(45px,32px) scale(1.09)}}
 .hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.2rem);align-items:center}
 .hero-badges{display:grid;gap:.9rem;justify-items:start;margin-bottom:1.4rem}
-.hero-tags{font:600 .72rem var(--mono);letter-spacing:.18em;color:var(--muted)}
+.avail{display:inline-flex;align-items:center;gap:.6rem;font:600 .8rem var(--mono);color:var(--muted)}
+.avail-dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--ok);animation:availPulse 2.4s ease-out infinite}
+@keyframes availPulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 35%,transparent)}70%{box-shadow:0 0 0 9px color-mix(in srgb,var(--ok) 0%,transparent)}100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 0%,transparent)}}
 .hero h1{font-size:clamp(2.5rem,5.8vw,4.3rem);font-weight:700;margin-bottom:1.3rem}
 .hero h1 .serif{font-size:1.04em}
 .hero .lead{font-size:1.05rem}
