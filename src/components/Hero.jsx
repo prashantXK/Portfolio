@@ -40,7 +40,7 @@ export default function Hero() {
       <div className="container hero-grid">
         <div className="hero-copy">
           <div className="hero-badges reveal">
-            <span className="avail"><span className="avail-dot" aria-hidden="true" />Available for freelance work</span>
+            <span className="avail"><span className="avail-dot" aria-hidden="true" />Less noise. More craft.</span>
           </div>
           <h1 className="reveal">Building <span className="grad serif">modern websites</span> with purpose and precision.</h1>
           <p className="lead reveal">Frontend developer crafting responsive, user-focused websites with React and WordPress — fast, functional and maintainable from code to deployment.</p>
